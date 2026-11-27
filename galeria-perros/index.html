@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galería de perros</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Galería de perros</h1>
+
+      <div class="filtro">
+        <label for="selector-raza">Raza</label>
+        <select id="selector-raza">
+          <option value="">Todas las razas</option>
+        </select>
+      </div>
+
+      <p class="contador" id="contador">0 imágenes · raza: Todas</p>
+
+      <!-- Mensajes: carga (role="status") y error (role="alert") -->
+      <div id="zona-carga"></div>
+      <div id="zona-error"></div>
+
+      <section class="galeria" id="galeria" aria-label="Fotos de perros"></section>
+
+      <button type="button" class="boton" id="btn-mas">Traer 5 imágenes</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
